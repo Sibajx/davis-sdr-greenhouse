@@ -1,4 +1,4 @@
-# System architecture
+# System architecture (Version 1.0)
 
 See Figure 1 of the paper (`paper/IJSAMI.pdf`, section 3.3) for the full
 diagram. Layer-by-layer summary:
