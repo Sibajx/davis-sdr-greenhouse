@@ -1,10 +1,15 @@
-# Davis Vantage Pro 2 Telemetry Decoding via RTL-SDR in Greenhouse Environments
+# Davis Vantage Pro 2 Telemetry Decoding via RTL-SDR in Greenhouse Environments · Version 1.0
 
 [![CI/CD Pipeline](https://github.com/Sibajx/davis-sdr-greenhouse/actions/workflows/ci.yml/badge.svg)](https://github.com/Sibajx/davis-sdr-greenhouse/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.0-lightgrey.svg)](CITATION.cff)
+[![Current version](https://img.shields.io/badge/current-Version_2-informational.svg)](https://github.com/Sibajx/davis-sdr-greenhouse-v2)
 [![Publication Status](https://img.shields.io/badge/Paper-Published_in_IJSAMI_Vol._20,_2026-blue.svg)](paper/)
 
 Experimental validation and SDR telemetry decoding system for Davis Vantage Pro2 weather stations operating in the 902–928 MHz ISM band within greenhouse agricultural monitoring setups.
+
+> **This repository is Version 1.0**, the software and data behind the published article, kept unchanged as its reference.
+> The project continues in **[Sibajx/davis-sdr-greenhouse-v2](https://github.com/Sibajx/davis-sdr-greenhouse-v2)** (Version 2, the main repository): corrected protocol decoding, a two-phase SDR watchdog, a web dashboard and a second validation campaign (November 2026).
 
 ---
 
@@ -15,7 +20,7 @@ Experimental validation and SDR telemetry decoding system for Davis Vantage Pro2
 
 ---
 
-## 📊 Experimental Results (Aug 29 – Sep 4, 2026)
+## 📊 Experimental Results — Version 1.0 (Aug 29 – Sep 4, 2026)
 
 | Metric / Parameter | Evaluation Value |
 | :--- | :--- |

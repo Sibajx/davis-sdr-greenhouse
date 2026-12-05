@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software or repository, please cite the associated article."
-title: "A Low-Cost SDR-Based Edge IoT Architecture for Real-Time Decoding of Weather Telemetry in Cyber-Physical Greenhouse Drying Systems"
+title: "davis-sdr-greenhouse Version 1.0 — A Low-Cost SDR-Based Edge IoT Architecture for Real-Time Decoding of Weather Telemetry in Cyber-Physical Greenhouse Drying Systems"
 type: software
+version: "1.0.0"
 authors:
   - family-names: "Juárez-Rosales"
     given-names: "Mario U."

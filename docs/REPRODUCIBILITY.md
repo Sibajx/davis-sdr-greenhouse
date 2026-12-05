@@ -1,4 +1,4 @@
-# Reproducibility Guide: Davis Vantage Pro 2 Telemetry Decoding via RTL-SDR
+# Reproducibility Guide (Version 1.0): Davis Vantage Pro 2 Telemetry Decoding via RTL-SDR
 
 This document provides step-by-step instructions to reproduce the experimental validation and analysis published in **IJSAMI Vol. 20, 2026**.
 
