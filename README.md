@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <b>⏮️ Previous version (1.0) · current system: <a href="https://github.com/Sibajx/davis-sdr-greenhouse-v2">davis-sdr-greenhouse-v2</a></b><br><br>
   <b>Experimental validation and SDR telemetry decoding for Davis Vantage Pro 2 stations in greenhouse drying systems.</b><br>
   The software and data behind the article published in <i>IJSAMI</i> Vol. 20, 2026.
 </p>
@@ -12,7 +13,7 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square"></a>
   <a href="CITATION.cff"><img alt="Version" src="https://img.shields.io/badge/version-1.0-64748b?style=flat-square"></a>
   <a href="paper/"><img alt="Publication Status" src="https://img.shields.io/badge/paper-published_in_IJSAMI_Vol._20,_2026-1d4ed8?style=flat-square"></a>
-  <a href="https://github.com/Sibajx/davis-sdr-greenhouse-v2"><img alt="Current version" src="https://img.shields.io/badge/current-Version_2-0e7490?style=flat-square"></a>
+  <a href="https://github.com/Sibajx/davis-sdr-greenhouse-v2"><img alt="Current version" src="https://img.shields.io/badge/➡️_current_version-Version_2-0e7490?style=for-the-badge"></a>
 </p>
 
 <p align="center">
@@ -24,9 +25,18 @@
 
 ---
 
-> [!IMPORTANT]
-> **This repository is Version 1.0**, the software and data behind the published article, kept unchanged as its reference.
-> The project continues in **[Sibajx/davis-sdr-greenhouse-v2](https://github.com/Sibajx/davis-sdr-greenhouse-v2)** (Version 2, the main repository): corrected protocol decoding, a two-phase SDR watchdog, a web dashboard and a second validation campaign (November 2026).
+> [!WARNING]
+> ### ⏮️ This is the previous version (1.0)
+> It is kept **unchanged** only as the reference for the published article. It is no longer developed or operated.
+> **For the current system, go to [➡️ Sibajx/davis-sdr-greenhouse-v2](https://github.com/Sibajx/davis-sdr-greenhouse-v2)** (Version 2, the main repository): corrected protocol decoding, a two-phase SDR watchdog (MTBF from 1.5 h to 60 h), a web dashboard and a second validation campaign (November 2026).
+
+| | Version 1.0 (this repo) | **Version 2** |
+|---|---|---|
+| Status | 📦 Frozen: article reference | ✅ **In continuous operation** |
+| Packet delivery (same method) | 98.93 % (95.10 % with the article's method) | **99.09 %** |
+| Watchdog restarts | 15.8 / day | **0.4 / day** |
+| Interface | curses console | **Web dashboard** with history, reception monitor and exports |
+| Repository | [davis-sdr-greenhouse](https://github.com/Sibajx/davis-sdr-greenhouse) | **[davis-sdr-greenhouse-v2](https://github.com/Sibajx/davis-sdr-greenhouse-v2)** |
 
 ---
 
