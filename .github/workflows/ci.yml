@@ -6,17 +6,29 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   lint-and-test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
-        python-version: ["3.9", "3.11", "3.12"]
+        # Python 3.9 is no longer available on the hosted runners, so it
+        # runs inside the official python:3.9 container instead.
+        include:
+          - python-version: "3.9"
+            container: "python:3.9-slim"
+          - python-version: "3.11"
+          - python-version: "3.12"
+    container: ${{ matrix.container }}
 
     steps:
       - uses: actions/checkout@v4
 
       - name: Set up Python ${{ matrix.python-version }}
+        if: ${{ !matrix.container }}
         uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
